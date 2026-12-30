@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-  <version>3.1.1.0</version>
-  <url>https://github.com/jonylbcd/jcdevelopers-updates/releases/download/softventas-comercial-v3.1.1.0/SoftVentas-Comercial-3.1.1.0.zip</url>
+  <version>3.1.2.0</version>
+  <url>https://github.com/jonylbcd/jcdevelopers-updates/releases/download/softventas-comercial-v3.1.2.0/SoftVentas-Comercial-3.1.2.0.zip</url>
   <mandatory>false</mandatory>
-  <checksum algorithm="SHA256">0AB9A3455E700256EDF3A12069A58382779F365AADE01B56C3B1657AE19EEB8E</checksum>
+  <checksum algorithm="SHA256">2283253B4C7B654BB9309E63F784808CD66728645BF6D845869E9A9743A60850</checksum>
 </item>
